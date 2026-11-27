@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ascend-sparse-flash-attention"
+version = "0.1.0"
+description = "在昇腾 NPU 上按稀疏索引计算分组查询注意力"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[tool.setuptools]
+packages = ["ascend_sparse_flash_attention"]
